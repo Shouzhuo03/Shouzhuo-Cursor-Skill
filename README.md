@@ -1,5 +1,7 @@
 # 守拙鼠标动效
 
+https://github.com/user-attachments/assets/eb965c62-9a39-48e9-8290-15835c058e64
+
 适用于 Codex、Claude Code、Antigravity 等 Agent 的鼠标动效 Skill。
 
 - **优化已有动画**　给画面里的鼠标加上自然的缓动、点击回弹和拖拽惯性。
