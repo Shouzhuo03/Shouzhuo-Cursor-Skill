@@ -20,6 +20,14 @@
 
 名牌默认显示 **Cursor**，文字可以自定义。想改成什么，直接告诉你的 Agent 就行。
 
+## 安装
+
+把下面的仓库链接发给你的 Agent，让它帮你安装这个 Skill 就可以了。
+
+<https://github.com/Shouzhuo03/Shouzhuo-Cursor-Skill>
+
 ## 许可证
 
 本项目采用 [MIT 许可证](LICENSE)，允许商用、修改和分发。请保留版权声明和许可声明。
+
+© 2026 守拙Shouzhuo
